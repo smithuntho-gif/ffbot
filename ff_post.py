@@ -14,7 +14,6 @@ from playwright.sync_api import sync_playwright
 
 WEBHOOK = os.environ["DISCORD_WEBHOOK_URL"]
 TZ = ZoneInfo("Asia/Kolkata")
-NY = ZoneInfo("America/New_York")
 TODAY = dt.datetime.now(TZ)
 OUT = "calendar.png"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
